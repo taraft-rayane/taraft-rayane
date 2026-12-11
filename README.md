@@ -85,7 +85,6 @@
 When I'm not coding or studying, I'm probably:
 
 - 🛠️ Building or upgrading PCs, and messing with hardware in general
-- 🐧 Ricing my Arch setup (it's never finished)
 - 🌐 Running homelab experiments and modding old consoles
 
 ---
